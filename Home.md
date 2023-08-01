@@ -1,5 +1,9 @@
 ![Logo](images/banner.svg)
 
+### **This wiki is outdated! The new documentation website is now available at https://pwasforfirefox.filips.si/.**
+
+---
+
 Welcome to the PWAsForFirefox wiki! It contains installation, setup and usage guides for the PWAsForFirefox project. For detailed technical documentation, check the repository itself, and the source code.
 
 ## Resources
